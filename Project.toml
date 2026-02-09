@@ -1,0 +1,13 @@
+name = "TerminationAnalyzer"
+uuid = "2c4f00ab-fcf3-4285-abe9-73f6e9072397"
+authors = ["abap34 <abap0002@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.13"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
